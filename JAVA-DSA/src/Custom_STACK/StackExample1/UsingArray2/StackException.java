@@ -1,4 +1,4 @@
-package STACK.StackExample1.UsingArray2;
+package Custom_STACK.StackExample1.UsingArray2;
 
 public class StackException extends RuntimeException{
     public StackException(String msg){

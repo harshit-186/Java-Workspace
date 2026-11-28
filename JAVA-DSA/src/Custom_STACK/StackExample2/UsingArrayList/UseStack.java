@@ -1,4 +1,4 @@
-package STACK.StackExample2.UsingArrayList;
+package Custom_STACK.StackExample2.UsingArrayList;
 
 import java.util.Scanner;
 

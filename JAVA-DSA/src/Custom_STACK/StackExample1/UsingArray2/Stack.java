@@ -1,4 +1,4 @@
-package STACK.StackExample1.UsingArray2;
+package Custom_STACK.StackExample1.UsingArray2;
 
 //import StackExample.UsingArray.StackException;
 

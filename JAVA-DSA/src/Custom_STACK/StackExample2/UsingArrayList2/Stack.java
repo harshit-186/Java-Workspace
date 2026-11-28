@@ -1,4 +1,4 @@
-package STACK.StackExample2.UsingArrayList;
+package Custom_STACK.StackExample2.UsingArrayList2;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -6,7 +6,7 @@ import java.util.List;
 public class Stack {
     private List<Integer> list ;
     private int tos;
-    public Stack (){
+    public Stack(){
         tos = -1;
         list=new ArrayList<>();
     }

@@ -1,29 +1,25 @@
-package STACK.StackExample1;
+package Custom_STACK.StackExample2.UsingArrayList;
+
+import java.util.ArrayList;
+import java.util.List;
 
 public class Stack {
-    private int [] arr ;
-    private int size ;
+    private List<Integer> list ;
     private int tos;
-    public Stack (int size){
-        this.size=size;
+    public Stack (){
         tos = -1;
-        arr = new int[size];
+        list=new ArrayList<>();
     }
     public void push(int x){
-        if(tos==size-1){
-            System.out.println("Stack Overflow");
-            return;
-        }
         tos++;
-        arr[tos]= x;
-        // arr[++tos]=x;
+        list.add(x);
     }
     public int pop(){
         if(tos==-1){
             System.out.println("Stack Underflow");
             return -1;
         }
-        int x = arr[tos];
+        int x = list.get(tos);
         tos--;
         return x;
         //return arr[tos--];
@@ -33,6 +29,6 @@ public class Stack {
             System.out.println("Stack Underflow");
             return -1;
         }
-        return arr[tos];
+        return list.get(tos);
     }
 }
