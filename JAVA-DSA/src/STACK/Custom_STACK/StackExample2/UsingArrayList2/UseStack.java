@@ -1,11 +1,11 @@
-package Custom_STACK.StackExample1.UsingArray;
+package STACK.Custom_STACK.StackExample2.UsingArrayList2;
 
-//import StackExample.Stack;
+import STACK.Custom_STACK.StackExample1.UsingArray1.StackException;
 
 public class UseStack {
     static void main(String[] args) {
-        Stack stack = new Stack(5);
         int x = 10;
+        Stack stack = new Stack();
         try {
             for (int i = 1; i <= 6; i++) {
                 stack.push(x);
@@ -17,11 +17,11 @@ public class UseStack {
         }
         System.out.println("Top element : "+stack.peek());
         try{
-        for(int i = 1 ; i <=6 ; i++) {
-            x = stack.pop();
-            System.out.println("Popped element : " + x);
-        }
-            }catch(StackException ex){
+            for(int i = 1 ; i <=6 ; i++) {
+                x = stack.pop();
+                System.out.println("Popped element : " + x);
+            }
+        }catch(StackException ex){
             System.out.println(ex.getMessage());
         }
     }

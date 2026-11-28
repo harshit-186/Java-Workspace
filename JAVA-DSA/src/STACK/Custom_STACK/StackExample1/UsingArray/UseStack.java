@@ -1,4 +1,4 @@
-package Custom_STACK.StackExample1;
+package STACK.Custom_STACK.StackExample1.UsingArray;
 
 public class UseStack {
     static void main(String[] args) {

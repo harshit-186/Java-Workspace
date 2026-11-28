@@ -1,4 +1,4 @@
-package Custom_STACK.StackExample1.UsingArray2;
+package STACK.Custom_STACK.StackExample1.UsingArray2;
 
 //import StackExample.Stack;
 

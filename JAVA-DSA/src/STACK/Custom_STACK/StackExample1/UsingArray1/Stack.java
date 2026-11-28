@@ -1,4 +1,4 @@
-package Custom_STACK.StackExample1.UsingArray;
+package STACK.Custom_STACK.StackExample1.UsingArray1;
 
 public class Stack {
     private int [] arr ;
