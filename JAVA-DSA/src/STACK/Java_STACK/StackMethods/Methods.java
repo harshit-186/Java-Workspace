@@ -1,4 +1,4 @@
-package STACK.Java_STACK;
+package STACK.Java_STACK.StackMethods;
 
 import java.util.Stack;
 
