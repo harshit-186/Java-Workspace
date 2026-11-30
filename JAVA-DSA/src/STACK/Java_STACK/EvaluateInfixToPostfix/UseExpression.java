@@ -1,6 +1,4 @@
 package STACK.Java_STACK.EvaluateInfixToPostfix;
-
-import java.beans.Expression;
 import java.util.Scanner;
 
 public class UseExpression {
@@ -9,5 +7,6 @@ public class UseExpression {
         System.out.println("Enter a valid Postfix Expression: ");
         String postfix = sc.next();
         Expression obj = new Expression(postfix);
+        System.out.println("Result is "+obj.evaluate());
     }
 }
