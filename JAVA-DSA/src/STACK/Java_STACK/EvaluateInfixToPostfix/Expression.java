@@ -9,7 +9,7 @@ public class Expression {
     }
     public double evaluate(){
         Stack<Double> stack = new Stack<>();
-        for(int i = 0 ; i<postfix.length(); i++){
+        // left to right traverse in Stack
             for (char ch : postfix.toCharArray()){
                 if(Character.isDigit(ch)){
                     double a = ch - '0';
@@ -21,7 +21,6 @@ public class Expression {
                     stack.push(ans);
                 }
             }
-        }
         return  stack.pop();
     }
     private double evaluate(double op1 , double op2 , char ch) {
