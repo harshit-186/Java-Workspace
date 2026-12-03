@@ -8,5 +8,7 @@ public class UseConvertor {
         System.out.println("Enter a infix expression..");
         String infix = sc.next();
         Convertor cvt = new Convertor(infix);
+        cvt.convert();
+        cvt.display();
     }
 }
