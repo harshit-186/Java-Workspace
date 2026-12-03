@@ -1,7 +1,5 @@
 package STACK.Java_STACK.CovertingInfixToPostfix;
 
-//import STACK.Custom_STACK.StackExample1.UsingArray.Stack;
-
 import java.util.Stack;
 
 public class Convertor {
