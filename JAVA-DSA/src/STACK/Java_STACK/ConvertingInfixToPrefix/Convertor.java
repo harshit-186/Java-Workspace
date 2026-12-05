@@ -25,30 +25,29 @@ public class Convertor {
             return 0;
         }
     }
-    public void convert(){
+    public void convert() {
         Stack<Character> stack = new Stack<>();
-        for(char ch:infix.toCharArray()){
-            if(Character.isLetterOrDigit(ch)){
-                prefix+=ch;
-            }else{
-                while(!stack.empty()){
-                    int result = precedence(stack.peek(),ch);
-                    if(result==1){
+        for (char ch : infix.toCharArray()) {
+            if (!Character.isLetterOrDigit(ch)) {
+                while (!stack.empty()) {
+                    int result = precedence(stack.peek(), ch);
+                    if (result == 1) {
                         break;
-                    }
-                    else{
-                        prefix+=stack.pop();
+                    } else {
+                        prefix += stack.pop();
                     }
                 }
                 stack.push(ch);
+            } else {
+                prefix += ch;
             }
-        }
-        while(!stack.empty()){
-            prefix+=stack.pop();
+            while (!stack.empty()) {
+                prefix += stack.pop();
+            }
         }
     }
     public void display(){
         System.out.println("Infix : "+infix);
-        System.out.println("Postfix : "+prefix);
+        System.out.println("Prefix : "+prefix);
     }
 }
