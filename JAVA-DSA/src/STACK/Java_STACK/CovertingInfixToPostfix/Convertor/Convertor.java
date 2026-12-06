@@ -1,4 +1,4 @@
-package STACK.Java_STACK.CovertingInfixToPostfix;
+package STACK.Java_STACK.CovertingInfixToPostfix.Convertor;
 
 import java.util.Stack;
 

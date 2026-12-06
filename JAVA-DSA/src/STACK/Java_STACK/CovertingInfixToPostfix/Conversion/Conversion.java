@@ -1,4 +1,4 @@
-package STACK.Java_STACK.CovertingInfixToPostfix;
+package STACK.Java_STACK.CovertingInfixToPostfix.Conversion;
 
 import java.util.Stack;
 
@@ -8,11 +8,10 @@ public class Conversion {
 
     public Conversion(String infix) {
         this.infix = infix;
-        postfix = "";
+        postfix ="";
     }
 
     public int precedence(char op) {
-
         switch (op) {
             case '$':
                 return 3;
@@ -37,21 +36,19 @@ public class Conversion {
                 while (!stack.empty()) {
                     if (precedence(stack.peek()) >= precedence(ch))
                         postfix += stack.pop();
-
-                    else {
+                    else
                         break;
-                    }
                 }
                 stack.push(ch);
             }
-
+        }
             while (!stack.empty()) {
                 postfix += stack.pop();
             }
-        }
-        public void display() {
+
+    }
+        public void display(){
             System.out.println("Infix : " + infix);
             System.out.println("Postfix : " + postfix);
         }
-    }
 }

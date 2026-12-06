@@ -1,13 +1,13 @@
-package STACK.Java_STACK.CovertingInfixToPostfix;
+package STACK.Java_STACK.CovertingInfixToPostfix.Conversion;
 
 import java.util.Scanner;
 
-public class UseConvertor {
+public class UseConversion {
     static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a infix expression..");
         String infix = sc.next();
-        Convertor cvt = new Convertor(infix);
+        Conversion cvt = new Conversion(infix);
         cvt.convert();
         cvt.display();
     }
