@@ -1,4 +1,4 @@
-package STACK.Java_STACK.ConvertingInfixToPrefix;
+package STACK.Java_STACK.ConvertingInfixToPrefix.Convert;
 
 import java.util.Stack;
 
