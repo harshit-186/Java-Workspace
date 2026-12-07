@@ -45,7 +45,6 @@ public class Conversion {
             while (!stack.empty()) {
                 postfix += stack.pop();
             }
-
     }
         public void display(){
             System.out.println("Infix : " + infix);

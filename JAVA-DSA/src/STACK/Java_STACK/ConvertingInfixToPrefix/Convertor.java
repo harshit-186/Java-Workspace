@@ -27,24 +27,25 @@ public class Convertor {
     }
     public void convert() {
         Stack<Character> stack = new Stack<>();
-        for (char ch : infix.toCharArray()) {
-            if (!Character.isLetterOrDigit(ch)) {
-                while (!stack.empty()) {
-                    int result = precedence(stack.peek(), ch);
-                    if (result == 1) {
-                        break;
-                    } else {
-                        prefix += stack.pop();
-                    }
-                }
-                stack.push(ch);
-            } else {
-                prefix += ch;
-            }
+      for(int i = infix.length()-1; i>=0; i--){
+          char ch = infix.charAt(i);
+          if(Character.isLetterOrDigit(ch))
+              prefix+=ch;
+          else{
             while (!stack.empty()) {
+               int result = precedence(stack.peek(), ch);
+               if(result==0)
+                   break;
+            else
                 prefix += stack.pop();
             }
+            stack.push(ch);
         }
+    }
+      while(!stack.empty()){
+          prefix+=stack.pop();
+      }
+      prefix=new StringBuilder(prefix).reverse().toString();
     }
     public void display(){
         System.out.println("Infix : "+infix);
