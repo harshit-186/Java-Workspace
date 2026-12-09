@@ -33,27 +33,25 @@ public class Conversion {
             if (Character.isLetterOrDigit(ch)) {
                 postfix += ch;
             } else {
-                if(ch=='('){
+                if (ch == '(') {
                     stack.push(ch);
-                }
-                else if(ch==')'){
-                    while(stack.peek()!='('){
-                        postfix+=stack.pop();
+                } else if (ch == ')') {
+                    while (stack.peek() != '(') {
+                        postfix += stack.pop();
                     }
                     stack.pop();
-                }else{
+                } else {
                     while (!stack.empty()) {
-                        if(stack.peek()=='('){
+                        if (stack.peek() == '(') {
                             break;
                         }
-
-                    if (precedence(stack.peek()) >= precedence(ch))
-                        postfix += stack.pop();
-                    else
-                        break;
+                         if (precedence(stack.peek()) >= precedence(ch))
+                              postfix += stack.pop();
+                        else
+                            break;
+                    }
+                    stack.push(ch);
                 }
-                }
-                stack.push(ch);
             }
         }
         while (!stack.empty()) {
