@@ -1,4 +1,4 @@
-package STACK.Java_STACK;
+package STACK.Java_STACK.SortStackInterview;
 
 //import STACK.Custom_STACK.StackExample1.UsingArray.Stack;
 

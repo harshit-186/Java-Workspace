@@ -1,4 +1,4 @@
-package STACK.Java_STACK;
+package STACK.Java_STACK.SortStackInterview;
 
 import java.util.Stack;
 
