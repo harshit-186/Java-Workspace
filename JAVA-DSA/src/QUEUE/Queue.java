@@ -12,20 +12,25 @@ public class Queue {
     }
     public void enqueue(int x ){
         if(rear== arr.length-1){
-            System.out.println("Queue OverFlow..");
-            //break
+            //QueueException ex = new QueueException("Stack Overflow");
+            //throw ex;
+            throw new QueueException("Stack Overflow");
         }
-//        rear++;
+        rear++;
         arr[++rear]=x;
     }
 
     public int dequeue(){
-        if(front==arr.length){
-            System.out.println("Queue UnderFlow..");
+        if(front>rear){
+            throw new QueueException("Stack Underflow");
         }
         return arr[front++];
     }
-    public void display(){
-        System.out.println(Arrays.toString(arr));
+
+    public int peek(){
+        if(front>rear){
+            throw new QueueException("Stack Underflow");
+        }
+        return arr[front];
     }
 }

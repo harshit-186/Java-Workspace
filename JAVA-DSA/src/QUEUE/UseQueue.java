@@ -8,8 +8,6 @@ public class UseQueue {
         q.enqueue(30);
         q.enqueue(40);
         q.enqueue(50);
-        q.display();
-        System.out.println("Dequeue : "+q.dequeue()
-        );
+        System.out.println("Dequeue : "+q.dequeue());
     }
 }
