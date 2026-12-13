@@ -17,14 +17,16 @@ public class Queue {
             throw new QueueException("Stack Overflow");
         }
         rear++;
-        arr[++rear]=x;
+        arr[rear]=x;
     }
 
     public int dequeue(){
         if(front>rear){
             throw new QueueException("Stack Underflow");
         }
-        return arr[front++];
+         int x = arr[front];
+        front++;
+        return x;
     }
 
     public int peek(){
