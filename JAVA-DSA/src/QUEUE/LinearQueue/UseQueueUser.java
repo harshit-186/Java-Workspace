@@ -1,4 +1,4 @@
-package QUEUE;
+package QUEUE.LinearQueue;
 
 import java.util.Scanner;
 

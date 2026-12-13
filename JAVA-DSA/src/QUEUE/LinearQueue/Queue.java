@@ -1,6 +1,4 @@
-package QUEUE;
-
-import java.util.Arrays;
+package QUEUE.LinearQueue;
 
 public class Queue {
     private int[] arr ;
