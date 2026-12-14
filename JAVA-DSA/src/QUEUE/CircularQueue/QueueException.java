@@ -1,6 +1,5 @@
 package QUEUE.CircularQueue;
 
-import QUEUE.LinearQueue.Queue;
 
 public class QueueException extends RuntimeException{
     public QueueException(String message){
