@@ -18,7 +18,7 @@ public class UseQueueUser {
                         x = sc.nextInt();
                         queue.enqueue(x);
                         System.out.println("Element inserted successfully");
-                    }catch (QUEUE.LinearQueue.QueueException e){
+                    }catch (QueueException e){
                         System.out.println(e.getMessage());
                     }
                 }
