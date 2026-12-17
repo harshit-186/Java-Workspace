@@ -1,4 +1,4 @@
-package LinkedList.NodeList;
+package LinkedList.BadNodeList;
 
 public class UseNode {
     static void main(String[] args) {
