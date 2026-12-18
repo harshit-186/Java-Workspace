@@ -17,4 +17,17 @@ public class LinkedList {
         }
         temp.setNext(p);
     }
+
+    public void display(){
+        if(start==null){
+            System.out.println("No element in LinkedList");
+            return;
+        }
+        Node temp = start;
+        while(temp.getNext()!=null){
+            System.out.println("Data : "+temp.getData());
+            temp=temp.getNext();
+        }
+        System.out.println("Data : "+temp.getData());
+    }
 }
