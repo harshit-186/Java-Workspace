@@ -1,5 +1,7 @@
 package LinkedList.ListNode;
 
+import java.sql.SQLOutput;
+
 public class LinkedList {
     private Node start;
     public LinkedList(){
@@ -29,5 +31,19 @@ public class LinkedList {
             temp=temp.getNext();
         }
         System.out.println("Data : "+temp.getData());
+    }
+
+    public int delete(){
+        if(start == null){
+            System.out.println("No Element in List.");
+            return 0;
+        }
+        Node temp = start;
+        while(temp.getNext()!=null){
+            temp=temp.getNext();
+        }
+        int x = temp.getData();
+
+        return x;
     }
 }

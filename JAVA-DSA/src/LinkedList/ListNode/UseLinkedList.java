@@ -11,5 +11,7 @@ public class UseLinkedList {
         list.append(50);
 
          list.display();
+        System.out.println("Deleted : "+list.delete());
+        System.out.println("Deleted : "+list.delete());
     }
 }
