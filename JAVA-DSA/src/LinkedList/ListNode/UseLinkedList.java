@@ -10,8 +10,9 @@ public class UseLinkedList {
         list.append(40);
         list.append(50);
 
+         list.prepend(60);
+        list.prepend(70);
+
          list.display();
-        System.out.println("Deleted : "+list.delete());
-        System.out.println("Deleted : "+list.delete());
     }
 }

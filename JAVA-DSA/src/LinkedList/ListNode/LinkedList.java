@@ -26,24 +26,15 @@ public class LinkedList {
             return;
         }
         Node temp = start;
-        while(temp.getNext()!=null){
+        while(temp!=null){
             System.out.println("Data : "+temp.getData());
             temp=temp.getNext();
         }
-        System.out.println("Data : "+temp.getData());
     }
 
-    public int delete(){
-        if(start == null){
-            System.out.println("No Element in List.");
-            return 0;
-        }
-        Node temp = start;
-        while(temp.getNext()!=null){
-            temp=temp.getNext();
-        }
-        int x = temp.getData();
-
-        return x;
-    }
+   public void prepend(int x){
+        Node p = new Node(x);
+        p.setNext(start);
+        start=p;
+   }
 }
