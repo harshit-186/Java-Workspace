@@ -37,4 +37,15 @@ public class LinkedList {
         p.setNext(start);
         start=p;
    }
+
+   public int countNodes(){
+        int count = 0;
+        Node temp = start;
+        while(temp!=null){
+            temp = temp.getNext();
+            count++;
+        }
+        return count;
+   }
+
 }
