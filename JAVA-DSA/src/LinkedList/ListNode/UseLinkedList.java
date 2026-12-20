@@ -14,5 +14,6 @@ public class UseLinkedList {
         list.prepend(70);
 
          list.display();
+        System.out.println("Nodes present in list : "+list.countNodes());
     }
 }
