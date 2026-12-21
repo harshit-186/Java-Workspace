@@ -38,6 +38,22 @@ public class LinkedList {
         start=p;
    }
 
+   public int searchNode(int x){
+        if(start==null) {
+            return 0;
+        }
+        int pos = 0;
+        Node temp = start;
+        while(temp!=null){
+            pos++;
+            if(temp.getData()==x){
+                return  pos;
+            }
+            temp=temp.getNext();
+        }
+        return -1;
+   }
+
    public int countNodes(){
         int count = 0;
         Node temp = start;
