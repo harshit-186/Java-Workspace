@@ -1,0 +1,67 @@
+package LinkedList.MethodOfList;
+
+import LinkedList.ListNode.Node;
+
+public class LinkedList {
+    private Node start;
+    public LinkedList(){
+        this.start=null;
+    }
+    public void append(int x ){
+        Node p = new Node(x);
+        if(start == null){
+            start = p;
+            return;
+        }
+        Node temp = start;
+        while(temp.getNext()!=null){
+            temp=temp.getNext();
+        }
+        temp.setNext(p);
+    }
+
+    public void display(){
+        if(start==null){
+            System.out.println("No element in LinkedList");
+            return;
+        }
+        Node temp = start;
+        while(temp!=null){
+            System.out.println("Data : "+temp.getData());
+            temp=temp.getNext();
+        }
+    }
+
+   public void prepend(int x){
+        Node p = new Node(x);
+        p.setNext(start);
+        start=p;
+   }
+
+   public int searchNode(int x){
+        if(start==null) {
+            return 0;
+        }
+        int pos = 0;
+        Node temp = start;
+        while(temp!=null){
+            pos++;
+            if(temp.getData()==x){
+                return  pos;
+            }
+            temp=temp.getNext();
+        }
+        return -1;
+   }
+
+   public int countNodes(){
+        int count = 0;
+        Node temp = start;
+        while(temp!=null){
+            temp = temp.getNext();
+            count++;
+        }
+        return count;
+   }
+
+}
