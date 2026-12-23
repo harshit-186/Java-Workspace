@@ -64,4 +64,25 @@ public class LinkedList {
         return count;
    }
 
+   public void addPos(int pos,int x){
+        int count = countNodes();
+        if(pos<0 || pos>count){
+            throw new IllegalArgumentException("Invalid positiom");
+        }
+        Node p = new Node(x);
+        if(pos==0){
+            p.setNext(start);
+            start=p;
+            return;
+        }
+        int i = 0;
+        Node temp = start;
+        while(i<pos-1){
+            temp = temp.getNext();
+            i++;
+        }
+        p.setNext(temp.getNext());
+        temp.setNext(p);
+   }
+
 }
