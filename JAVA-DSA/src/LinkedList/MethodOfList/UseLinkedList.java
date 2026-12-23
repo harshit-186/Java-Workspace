@@ -2,7 +2,7 @@ package LinkedList.MethodOfList;
 
 public class UseLinkedList {
     static void main(String[] args) {
-        LinkedList.ListNode.LinkedList list = new LinkedList.ListNode.LinkedList();
+       LinkedList list = new LinkedList();
         //var list = new LinkedList();
         list.append(10);
         list.append(20);

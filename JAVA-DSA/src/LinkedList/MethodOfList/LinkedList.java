@@ -1,6 +1,6 @@
 package LinkedList.MethodOfList;
 
-import LinkedList.ListNode.Node;
+import LinkedList.MethodOfList.ListNode.Node;
 
 public class LinkedList {
     private Node start;

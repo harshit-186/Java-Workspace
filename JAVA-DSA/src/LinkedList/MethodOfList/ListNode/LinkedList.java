@@ -1,6 +1,4 @@
-package LinkedList.ListNode;
-
-import java.sql.SQLOutput;
+package LinkedList.MethodOfList.ListNode;
 
 public class LinkedList {
     private Node start;

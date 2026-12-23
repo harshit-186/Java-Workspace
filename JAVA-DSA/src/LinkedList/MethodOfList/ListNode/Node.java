@@ -1,4 +1,4 @@
-package LinkedList.ListNode;
+package LinkedList.MethodOfList.ListNode;
 
 public class Node {
     private int data;
