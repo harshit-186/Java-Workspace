@@ -85,4 +85,26 @@ public class LinkedList {
         temp.setNext(p);
    }
 
+   public void insert(int x){
+        //sorting way
+       Node p = new Node(x);
+       if(start==null){
+           start=p;
+           return;
+       }
+       if(x<=start.getData()){
+           p.setNext(start);
+           start=p;
+           return;
+       }
+       Node temp = start;
+       Node prev = null;
+       while(temp!=null && temp.getData()<=x){
+           prev = temp;
+           temp=temp.getNext();
+       }
+       prev.setNext(p);
+       p.setNext(temp);
+   }
+
 }
