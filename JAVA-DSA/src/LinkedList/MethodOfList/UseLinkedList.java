@@ -12,6 +12,7 @@ public class UseLinkedList {
 
          list.prepend(60);
         list.prepend(70);
+        list.addPos(3,90);
 
          list.display();
         System.out.println("The element 40 at node no. : "+list.searchNode(40) );
