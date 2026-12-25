@@ -12,6 +12,8 @@ public class UseLinkedList {
 
          list.prepend(60);
         list.prepend(70);
+        list.insert(85);
+        list.insert(25);
         list.addPos(3,90);
 
          list.display();
