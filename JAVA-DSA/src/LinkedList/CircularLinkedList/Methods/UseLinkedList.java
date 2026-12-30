@@ -1,6 +1,6 @@
 package LinkedList.CircularLinkedList.Methods;
 
-import LinkedList.MethodOfList.LinkedList;
+import LinkedList.MethodOfList.ListNode2.LinkedList;
 
 public class UseLinkedList {
     static void main(String[] args) {

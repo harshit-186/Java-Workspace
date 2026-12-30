@@ -1,6 +1,6 @@
 package LinkedList.CircularLinkedList;
 
-import LinkedList.MethodOfList.ListNode.Node;
+import LinkedList.MethodOfList.ListNode1.Node;
 
 public class LinkedList {
     private Node start;

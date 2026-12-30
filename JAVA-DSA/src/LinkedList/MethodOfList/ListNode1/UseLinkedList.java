@@ -1,4 +1,4 @@
-package LinkedList.MethodOfList.ListNode;
+package LinkedList.MethodOfList.ListNode1;
 
 public class UseLinkedList {
     static void main(String[] args) {

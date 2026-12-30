@@ -1,5 +1,7 @@
 package LinkedList.MethodOfList;
 
+import LinkedList.MethodOfList.ListNode2.LinkedList;
+
 public class UseLinkedList {
     static void main(String[] args) {
        LinkedList list = new LinkedList();

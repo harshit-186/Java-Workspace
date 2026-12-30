@@ -2,7 +2,7 @@ package LinkedList.CircularLinkedList;
 
 public class UseLinkedList {
     static void main(String[] args) {
-       LinkedList.MethodOfList.LinkedList list = new LinkedList.MethodOfList.LinkedList();
+       LinkedList.MethodOfList.ListNode2.LinkedList list = new LinkedList.MethodOfList.ListNode2.LinkedList();
         //var list = new LinkedList();
         list.append(10);
         list.append(20);
