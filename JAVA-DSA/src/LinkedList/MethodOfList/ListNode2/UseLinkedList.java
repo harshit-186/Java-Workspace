@@ -1,6 +1,4 @@
-package LinkedList.MethodOfList;
-
-import LinkedList.MethodOfList.ListNode2.LinkedList;
+package LinkedList.MethodOfList.ListNode2;
 
 public class UseLinkedList {
     static void main(String[] args) {
