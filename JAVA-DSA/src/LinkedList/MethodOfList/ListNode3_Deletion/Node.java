@@ -1,4 +1,4 @@
-package LinkedList.MethodOfList.ListNode3;
+package LinkedList.MethodOfList.ListNode3_Deletion;
 
 public class Node {
     private int data;
