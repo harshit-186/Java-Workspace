@@ -9,13 +9,13 @@ public class UseLinkedList {
         list.append(30);
         list.append(40);
         list.append(50);
-         list.prepend(60);
+        list.prepend(60);
         list.prepend(70);
 
-         list.display();
-     System.out.println("Nodes before deletion present in list : "+list.countNodes());
+        list.display();
+        System.out.println("Nodes before deletion present in list : "+list.countNodes());
 
-     list.removeFirst();
+        System.out.println("Removed 1st element..! : "+list.removeFirst());
 
         System.out.println("Nodes present after deletion in list : "+list.countNodes());
     }

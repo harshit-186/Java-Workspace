@@ -36,13 +36,14 @@ public class LinkedList {
         }
         temp.setNext(p);
     }
-    public void removeFirst(){
+    public int removeFirst(){
         if(start==null){
-            System.out.println("List is Empty");
-            return;
+            throw new IllegalStateException("List is Empty!");
         }
-        System.out.println("Removed 1st element..!");
+        int x = start.getData();
+//        System.out.println("Removed 1st element..! : "+x);
         start = start.getNext();
+        return x;
 //        if(start.getNext()==null){
 //            start = null;
 //            return;
