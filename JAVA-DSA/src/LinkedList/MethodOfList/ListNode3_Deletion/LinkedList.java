@@ -19,17 +19,36 @@ public class LinkedList {
             temp=temp.getNext();
         }
     }
+    public void prepend(int x){
+        Node p = new Node(x);
+        p.setNext(start);
+        start=p;
+    }
+    public void append(int x ){
+        Node p = new Node(x);
+        if(start == null){
+            start = p;
+            return;
+        }
+        Node temp = start;
+        while(temp.getNext()!=null){
+            temp=temp.getNext();
+        }
+        temp.setNext(p);
+    }
     public void removeFirst(){
         if(start==null){
             System.out.println("List is Empty");
             return;
         }
-        if(start.getNext()==null){
-            start = null;
-            return;
-        }
-        Node temp = start ;
-        start = temp.getNext();
+        System.out.println("Removed 1st element..!");
+        start = start.getNext();
+//        if(start.getNext()==null){
+//            start = null;
+//            return;
+//        }
+//        Node temp = start ;
+//        start = temp.getNext();
     }
 
    public int countNodes(){
