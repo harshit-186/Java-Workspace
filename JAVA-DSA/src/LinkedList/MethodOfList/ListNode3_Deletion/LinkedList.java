@@ -51,7 +51,8 @@ public class LinkedList {
 //        Node temp = start ;
 //        start = temp.getNext();
     }
-    public int removeLast(){
+     // with two pointer use
+    public int removeLast_V1(){
         if(start==null){
             throw new IllegalStateException("List is Empty!");
         }
@@ -69,6 +70,28 @@ public class LinkedList {
         }
         int x=temp.getData();
         prev.setNext(null);
+        return x;
+    }
+     // with one pointer use
+    public int removeLast_V2(){
+        if(start==null){
+            throw new IllegalStateException("List is Empty!");
+        }
+        if(start.getNext()==null){
+            int x = start.getData();
+            start=null;
+            return x;
+        }
+        Node temp;
+        temp=start;
+//       Node prev = null;
+        while(temp.getNext().getNext()!=null){
+//            prev=temp;
+            temp=temp.getNext();
+        }
+        int x=temp.getNext().getData();
+        temp.setNext(null);
+//        prev.setNext(null);
         return x;
     }
 

@@ -16,7 +16,9 @@ public class UseLinkedList {
         System.out.println("Nodes before deletion present in list : "+list.countNodes());
 
         System.out.println("Removed 1st element..! : "+list.removeFirst());
-        System.out.println("Removed Last element..! : "+list.removeLast());
+        System.out.println("Removed Last element..! : "+list.removeLast_V1());
+        System.out.println("Removed Last element..! : "+list.removeLast_V2());
+
 
         System.out.println("Nodes present after deletion in list : "+list.countNodes());
     }
