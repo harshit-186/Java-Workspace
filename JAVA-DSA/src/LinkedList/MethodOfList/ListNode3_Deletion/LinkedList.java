@@ -51,6 +51,26 @@ public class LinkedList {
 //        Node temp = start ;
 //        start = temp.getNext();
     }
+    public int removeLast(){
+        if(start==null){
+            throw new IllegalStateException("List is Empty!");
+        }
+        if(start.getNext()==null){
+            int x = start.getData();
+            start=null;
+            return x;
+        }
+        Node temp,prev;
+        temp=start;
+        prev = null;
+        while(temp.getNext()!=null){
+            prev=temp;
+            temp=temp.getNext();
+        }
+        int x=temp.getData();
+        prev.setNext(null);
+        return x;
+    }
 
    public int countNodes(){
         int count = 0;
