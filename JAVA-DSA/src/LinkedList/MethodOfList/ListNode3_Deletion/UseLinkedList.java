@@ -13,6 +13,7 @@ public class UseLinkedList {
         list.prepend(70);
 
         list.display();
+        System.out.println("Remove node 20 : "+list.removeNode(20));
         System.out.println("Nodes before deletion present in list : "+list.countNodes());
 
         System.out.println("Removed 1st element..! : "+list.removeFirst());

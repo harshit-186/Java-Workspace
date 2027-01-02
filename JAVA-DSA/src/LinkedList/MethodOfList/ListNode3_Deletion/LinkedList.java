@@ -95,6 +95,27 @@ public class LinkedList {
         return x;
     }
 
+    public boolean removeNode(int x){
+        if(start==null){
+            return false;
+        }
+        if(start.getData()==x){
+            start=start.getNext();
+            return true;
+        }
+        Node temp = start;
+        Node prev = null;
+        while(temp!=null && temp.getData()!=x){
+            prev=temp;
+            temp=temp.getNext();
+        }
+        if(temp==null){
+            return false;
+        }
+        prev.setNext(temp.getNext());
+         return true;
+    }
+
    public int countNodes(){
         int count = 0;
         Node temp = start;
